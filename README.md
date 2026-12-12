@@ -1,6 +1,6 @@
 # saintmarzi-site
 
-The one-page site of **saint marzi**, music producer and developer: name, one line, social links and the free tools. Everything is centred in one narrow column. Plain HTML and CSS, no build step, no fonts, no scripts, no tracking.
+The one-page site of **saint marzi**, music producer and developer: name, one line, social icons and one link to his programs and plugins. Everything is centred in one narrow column, on one screen. Plain HTML and CSS, no build step, no fonts, no scripts, no tracking.
 
 Live: https://saintmarzi.freebuff.site
 
@@ -8,42 +8,33 @@ Live: https://saintmarzi.freebuff.site
 
 - `public/index.html` – the page
 - `public/style.css` – all the styles
-- `public/saintmeter.webp` – the tool preview, 320×200 (16:10)
-- `public/saintmeter-2x.webp` – the same picture at 640×400 for screens that need it
 - `public/favicon.ico`, `public/icon.png` – the "s" icon
 - `tools/` – scripts that draw the icon (not part of the site)
 - `sites.json`, `deploy/worker.js` – what the host deploys (static files plus a small worker)
 
 ## Change the social links
 
-Open `public/index.html` and edit the `<nav class="social">` block. Each network is one `<a>` with an inline SVG. To add Spotify, copy a link and swap in a Spotify path, then remove the comment above it:
+Open `public/index.html` and edit the `<nav class="social">` block. Each network is one `<a>` with an inline SVG, 26 px, grey, light on hover. To add Spotify, copy a link and swap in a Spotify path, then remove the comment above it:
 
 ```html
 <a href="https://open.spotify.com/artist/..." target="_blank" rel="noopener" aria-label="saint marzi on spotify (opens in a new tab)">
-  <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false">
-    <path d="..." fill="none" stroke="currentColor" stroke-width="1.6" />
+  <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false">
+    <path fill="currentColor" d="..." />
   </svg>
 </a>
 ```
 
-Icons are inline on purpose: no icon font, no CDN request. A new icon takes `currentColor`, so hover works without extra CSS. The row spaces itself; the gap stays 24 px.
+The x mark is the official X glyph as one filled path. Instagram and youtube are drawn as outlines in the same grey, so the row keeps an even weight. Icons take `currentColor`, so hover works without extra CSS.
 
-## Add or change a tool
+## Change the programs and plugins link
 
-Each tool is one `<li class="tool">` inside the `<ul>` of the `free tools` section:
+The line under the icons is one paragraph:
 
 ```html
-<li class="tool">
-  <img class="shot" src="/name.webp" srcset="/name.webp 320w, /name-2x.webp 640w" sizes="320px" width="320" height="200" alt="what the picture shows" decoding="async">
-  <p class="tool-name">name</p>
-  <p class="tool-line">one short line about it</p>
-  <a class="button" href="https://name.freebuff.site" target="_blank" rel="noopener" aria-label="open name (opens in a new tab)">open name</a>
-</li>
+<p class="programs"><a href="https://saintmeter.freebuff.site">programs &amp; plugins →</a></p>
 ```
 
-Put the new `<li>` right after the saintmeter one. The 44 px gap between tools is already set.
-
-For the picture: take a 16:10 screenshot, save it as WebP at 320×200 and at 640×400, and put both files in `public/`. Keep it light; the dark UI compresses well.
+It opens in the same tab and uses the same grey as the rest of the page. Change the address, or the words, right there.
 
 ## Draw the icon again
 
