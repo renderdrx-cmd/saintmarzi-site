@@ -28,10 +28,10 @@ Open `public/index.html` and edit the `<nav class="social">` block. Each network
 
 The x mark is the official X glyph as one filled path. Instagram and youtube are outlines in the same grey. Icons take `currentColor`, so hover works without extra CSS.
 
-## Change the programs and plugins link
+## Change the free plugins and programs link
 
 ```html
-<p class="programs"><a href="https://saintmarzi-repos.freebuff.site">programs &amp; plugins →</a></p>
+<p class="programs"><a href="https://saintmarzi-repos.freebuff.site">free plugins &amp; programs →</a></p>
 ```
 
 It opens in the same tab.
