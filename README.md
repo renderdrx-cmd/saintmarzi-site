@@ -1,6 +1,6 @@
 # saintmarzi-site
 
-The one-page site of **saint marzi**, music producer and developer, with a few quiet text pages beside it. Centred, dark, one narrow column, no build step, no fonts, no scripts, no tracking.
+The one-page site of **saint marzi**, music producer and app developer, with a few quiet text pages beside it. Centred, one narrow column, dark by default and light when the browser asks for it, no build step, no fonts, no scripts, no tracking.
 
 Live: https://saintmarzi.freebuff.site
 
@@ -52,7 +52,22 @@ The footer is the same block of HTML on every page:
 </p>
 ```
 
-It is 10 px, #6f6f6f, one centred row, and wraps to two centred lines on a very narrow screen.
+It is 10 px, #6f6f6f, one centred row, and wraps to two centred lines on a very narrow screen. It sits at the bottom of the window on every page: the content stays centred in the space above it.
+
+## Colours
+
+Every colour is a variable in `:root` in `public/style.css`. Dark is the default. A `@media (prefers-color-scheme: light)` block swaps the same variables when the browser or system asks for light. There is no switch and no script, and no stored choice.
+
+| token | dark | light |
+| --- | --- | --- |
+| `--bg` | `#0e0e0e` | `#f4f4f2` |
+| `--fg` | `#e9e9e9` | `#141414` |
+| `--muted` | `#8a8a8a` | `#5f5f5f` |
+| `--faint` | `#6f6f6f` | `#6f6f6f` |
+| `--line` | `#2c2c2c` | `#dcdcda` |
+| `--sep` | `#4a4a4a` | `#a6a6a6` |
+
+Contrast against the background: text 15.9:1 dark, 16.7:1 light; secondary 5.6:1 dark, 5.8:1 light; footer 3.8:1 dark, 4.6:1 light (the footer is meant to be nearly invisible). The `<meta name="theme-color">` pair and `<meta name="color-scheme" content="dark light">` follow the same setting.
 
 ## The text pages
 
