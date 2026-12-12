@@ -1,0 +1,143 @@
+:root {
+  --bg: #0e0e0e;
+  --fg: #e9e9e9;
+  --muted: #8a8a8a;
+  --line: #2c2c2c;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(52px, 12vh, 108px) 26px 22px;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+main {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+  flex: 1 0 auto;
+}
+
+h1 {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  color: var(--fg);
+}
+
+.tagline {
+  margin: 9px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.social {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 26px 0 0 -7px;
+}
+
+.social a {
+  display: inline-flex;
+  padding: 7px;
+  color: var(--muted);
+  transition: color 120ms linear;
+}
+
+.social a:hover,
+.social a:focus-visible {
+  color: var(--fg);
+}
+
+.social svg {
+  display: block;
+}
+
+.tools {
+  margin: clamp(44px, 9vh, 76px) 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.tools h2 {
+  margin: 0 0 16px;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.tools ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tools li + li {
+  margin-top: 20px;
+}
+
+.tools a {
+  color: var(--fg);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.tools a:hover,
+.tools a:focus-visible {
+  text-decoration: underline;
+  text-decoration-color: var(--muted);
+  text-underline-offset: 3px;
+}
+
+.tools p {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+footer {
+  width: 100%;
+  max-width: 560px;
+  margin: 56px auto 0;
+}
+
+footer p {
+  margin: 0;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+a:focus-visible {
+  outline: 1px solid var(--muted);
+  outline-offset: 2px;
+}
+
+@media (min-width: 600px) {
+  h1 {
+    font-size: 38px;
+  }
+}
