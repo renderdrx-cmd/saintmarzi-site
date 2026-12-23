@@ -26,7 +26,7 @@ Open `public/index.html` and edit the `<nav class="social">` block. Each network
 </a>
 ```
 
-The x mark is the official X glyph as one filled path. Instagram and youtube are outlines in the same grey. Icons take `currentColor`, so hover works without extra CSS.
+The x mark and tiktok are the official glyphs as one filled path each. Instagram and youtube are outlines in the same grey. Icons take `currentColor`, so hover works without extra CSS. The row is now x, instagram, youtube, tiktok; the spotify comment is still empty.
 
 ## Change the free plugins and programs link
 
