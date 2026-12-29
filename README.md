@@ -26,7 +26,7 @@ Open `public/index.html` and edit the `<nav class="social">` block. Each network
 </a>
 ```
 
-The x mark, tiktok and soundcloud are the official glyphs as one filled path each (soundcloud from Simple Icons), in the same grey. Instagram and youtube are outlines. Icons take `currentColor`, so hover works without extra CSS. SoundCloud is 28 px wide because its glyph is wide and flat. The row is now x, instagram, youtube, tiktok, soundcloud; the spotify comment is still empty.
+The x mark, tiktok and soundcloud are the official glyphs as one filled path each (soundcloud from Simple Icons), in the same grey. Instagram and youtube are outlines. Icons take `currentColor`, so hover works without extra CSS. SoundCloud is 32 px wide because its glyph is wide and flat. The row is now x, instagram, youtube, tiktok, soundcloud; the spotify comment is still empty.
 
 ## Change the free plugins and programs link
 
